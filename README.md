@@ -2,6 +2,8 @@
 
 **AI Agent Autonomy Boundaries and Human Rights Protection: A Governance Initiative**
 
+![倡議封面圖](./images/倡議封面圖.jpg)
+
 公開倡議文件 / Public Governance Initiative
 發布日期 / Publication Date: **2026 年 12 月 / December 2026**
 
@@ -53,6 +55,14 @@ AI 已不再只是回答問題、整理資料的工具，而是逐漸具備操�
 | 第八章 | 與 AI 治理及人格架構研究的關係 | 人格設計不能取代權限管理與責任制度 |
 | 第九章 | 結論：AI 的進步必須與人類權益並行 | 重新調整人與自主系統的權力與責任關係 |
 | — | 公開倡議聲明 | 六點主張，呼籲全球 AI 產業共同重視 |
+
+---
+
+## 圖片素材
+
+![倡議封面圖](./images/倡議封面圖.jpg)
+
+`images/倡議封面圖.jpg`（1200 × 1600）
 
 ---
 
